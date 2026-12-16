@@ -1,0 +1,31 @@
+{
+    "robotName" : "kapex",
+    "server": "192.168.0.21",
+    "port": 443,
+    "robotID" : "1",
+    "janus_stream": {
+        "enabled": true,
+        "image_topic": "/isaac/camera/internal/color/image",
+        "host": "127.0.0.1",
+        "rtp_port": 5004,
+        "fps": 10,
+        "width": 640,
+        "height": 360,
+        "bitrate_kbps": 1500
+    },
+    "_comments": {
+        "robotName": "RMS에 등록하는 로봇 이름입니다. TCP 메시지의 lk 필드로 전송되며, 현재 대시보드는 kapex를 명령 대상으로 사용합니다.",
+        "server": "ROStoTCP가 접속할 RMS 서버의 IP 주소 또는 호스트명입니다.",
+        "port": "RMS가 ROStoTCP 연결을 받는 TCP 포트입니다. Humanoid_RMS/config.json의 tcpPort와 맞춥니다.",
+        "robotID": "로봇의 문자열 식별자입니다. TCP 연결 등록 및 상태 메시지의 rID 필드로 전송됩니다.",
+        "janus_stream": "ROS 카메라 이미지를 H.264 RTP로 인코딩해 Janus로 보내는 설정입니다.",
+        "janus_stream.enabled": "true이면 카메라 토픽을 구독해 영상을 송출합니다. false이면 카메라 구독과 영상 송출을 끕니다.",
+        "janus_stream.image_topic": "카메라 이미지 입력을 받을 ROS 2 토픽입니다. 메시지 타입은 sensor_msgs/msg/Image입니다.",
+        "janus_stream.host": "RTP 패킷을 받을 Janus 서버 주소입니다. Janus와 ROStoTCP가 같은 PC에서 실행되면 127.0.0.1을 사용합니다.",
+        "janus_stream.rtp_port": "Janus가 H.264 RTP 영상을 수신하는 UDP 포트입니다. Janus Streaming의 videoport와 맞춥니다.",
+        "janus_stream.fps": "송출 영상의 초당 프레임 수입니다. 양의 정수로 설정하며, 입력이 더 빠르면 이 값에 맞춰 일부 프레임만 보냅니다.",
+        "janus_stream.width": "송출 영상의 가로 픽셀 수입니다. width와 height가 둘 다 양수일 때 해당 크기로 조정합니다.",
+        "janus_stream.height": "송출 영상의 세로 픽셀 수입니다. width나 height 중 하나가 0 이하이면 입력 영상 크기를 사용합니다.",
+        "janus_stream.bitrate_kbps": "H.264 인코더의 목표 비트레이트입니다. 단위는 kbps이며, 영상 압축 품질과 네트워크 사용량에 영향을 줍니다."
+    }
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ros_to_tcp</name>
+  <version>0.0.0</version>
+  <description>ROStoTCP bridge between ROS 2 and the RMS TCP server</description>
+
+  <maintainer email="jaebum98@naver.com">root</maintainer>
+  <license>MIT</license>
+
+  <!-- 빌드 도구 -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- 빌드 시 필요한 패키지 -->
+  <build_depend>rclcpp</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>nav_msgs</build_depend>
+  <build_depend>geometry_msgs</build_depend>
+  <build_depend>action_msgs</build_depend>
+  <build_depend>sensor_msgs</build_depend>
+  <build_depend>cv_bridge</build_depend>
+  <build_depend>tf2</build_depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <build_depend>ament_index_cpp</build_depend>
+  <build_depend>rosidl_default_generators</build_depend>
+  <build_depend>libjsoncpp-dev</build_depend>
+
+  <!-- 실행 시 필요한 패키지 -->
+  <exec_depend>rclcpp</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>action_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>tf2</exec_depend>
+  <exec_depend>ament_index_cpp</exec_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <exec_depend>libjsoncpp-dev</exec_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
