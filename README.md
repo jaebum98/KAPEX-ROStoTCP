@@ -4,6 +4,8 @@ ROStoTCP는 ROS 2와 Humanoid RMS 사이의 TCP JSON 브리지입니다. 위치�
 
 ## 빌드와 실행
 
+**권장 설치 위치**는 로봇의 ROS 2 PC입니다. 로봇의 ROS 2 토픽과 서비스에 접근할 수 있다면 외부 PC에서도 실행할 수 있습니다.
+
 ROS 2 Humble 환경에서 [설정 파일](src/config.json)의 `server`와 `port`를 RMS의 TCP 수신 주소와 포트에 맞춥니다. KAPEX_Library 루트에서 다음 명령을 실행합니다.
 
 ```bash

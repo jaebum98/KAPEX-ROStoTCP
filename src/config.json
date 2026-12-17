@@ -1,6 +1,6 @@
 {
     "robotName" : "kapex",
-    "server": "192.168.0.21",
+    "server": "161.122.113.64",
     "port": 443,
     "robotID" : "1",
     "janus_stream": {
